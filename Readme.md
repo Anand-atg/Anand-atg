@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm M Anand</h1>
-<h3 align="center">Data Analyst | MIS Reporting | BI Developer</h3>
+<h3 align="center">Data Analyst | MIS Reporting |
 
 ---
 
@@ -31,7 +31,6 @@ Data-driven professional with 5+ years of experience in business analysis, data 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black)  
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)  
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=Microsoft%20Excel&logoColor=white)  
-![Google Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=google%20looker&logoColor=white)
 
 ### 💾 Databases
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)  
@@ -40,9 +39,6 @@ Data-driven professional with 5+ years of experience in business analysis, data 
 ### 🐍 Programming & Scripting
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### ⚙️ Workflow & Automation
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=Microsoft%20Power%20Automate&logoColor=white)  
-![Excel Macros](https://img.shields.io/badge/VBA_Macros-1F6F43?style=for-the-badge)
 
 ### 🎨 Design & Collaboration
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)  
@@ -50,20 +46,23 @@ Data-driven professional with 5+ years of experience in business analysis, data 
 
 ---
 
+
 ## 💼 Projects
 
-### 📌 Retail Sales Dashboard – Power BI  
-- Designed a sales dashboard using DAX and slicers to track performance by region and product category.  
-- Automated data refresh with Power BI Service for daily executive review.
+### 🚗 EV Market Analysis Dashboard – Excel & Power BI  
+- Developed a dynamic Power BI dashboard to evaluate India's EV market landscape  
+- Identified regional and segment trends to support AtliQ Motors' expansion strategy  
+- Synthesized Excel-based raw data into actionable KPIs and strategic insights  
 
-### 📌 Banking Operations MIS – Excel + SQL  
-- Built a robust MIS tracker using Power Query and SQL to report on SLA/TAT adherence.  
-- Reduced manual effort by 40% through Excel macros and VBA automation.
+### 🛍 Sales Analysis Dashboard – Python  
+- Cleaned and transformed retail sales data using Python libraries (Pandas, NumPy)  
+- Engineered data models and visualized sales trends using Matplotlib and Seaborn  
+- Integrated results into a Power BI dashboard to highlight revenue patterns and growth drivers  
 
-### 📌 SQL Practice Guide – GitHub Repository  
-- A collection of 400+ solved SQL interview questions across real business cases.  
-- Covers joins, aggregations, ranking, windows functions, and optimization.
-
+### 🎬 Netflix & Spotify Content Analysis – PostgreSQL  
+- Queried large datasets to analyze global content trends across platforms like Netflix and Spotify  
+- Explored viewer preferences, content ratings, and genre distribution using advanced SQL techniques  
+- Uncovered key audience insights to inform content planning and recommendation strategies 
 ---
 
 ## 📊 GitHub Stats:
